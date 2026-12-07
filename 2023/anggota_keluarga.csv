@@ -1,0 +1,76 @@
+NIK,Nama,TTL,Status Hubungan,Status Perkawinan,Gaji,Jenis Pekerjaan,Agama,Kode Rumah,Tingkat
+0000000000000001,Pak Sutajo,"Jember, 28-07-1933",Kepala Keluarga,kawin,3000000,Pensiunan,Islam,A1,A
+0000000000000002,Bu Sutajo,"Jember, 12-07-1940",Istri,kawin,0,Tidak Bekerja,Islam,A1,A
+0000000000000003,Pak Jais,"Jember, 01-07-1963",Kepala Keluarga,kawin,3000000,Pensiunan,Islam,B1,B
+0000000000000004,Bu Jais,"Jember, 15-03-1966",Istri,kawin,0,Tidak Bekerja,Islam,B1,B
+0000000000000005,Pak Pardi,"Jember, 14-12-1965",Kepala Keluarga,kawin,3000000,Pensiunan,Islam,B2,B
+0000000000000006,Bu Pardi,"Jember, 07-08-1966",Istri,kawin,0,Tidak Bekerja,Islam,B2,B
+0000000000000007,Pak Udin,"Jember, 11-09-1968",Kepala Keluarga,kawin,3000000,Pensiunan,Islam,B3,B
+0000000000000008,Bu Udin,"Jember, 09-09-1968",Istri,kawin,3000000,Pensiunan,Islam,B3,B
+0000000000000009,Pak Suprapto,"Jember, 13-12-1983",Kepala Keluarga,kawin,5000000,BUMN,Islam,C1,C
+0000000000000010,Bu Suprapto,"Jember, 22-04-1977",Istri,kawin,6430981,Swasta,Islam,C1,C
+0000000000000011,Indra,"Jember, 20-10-2012",Anak,belum kawin,0,Pelajar,Islam,C1,C
+0000000000000012,Rani,"Jember, 21-02-2005",Anak,belum kawin,0,Pelajar,Islam,C1,C
+0000000000000013,Pak Fahmi,"Jember, 14-08-1978",Kepala Keluarga,kawin,2727962,Swasta,Islam,C2,C
+0000000000000014,Bu Fahmi,"Jember, 21-05-1987",Istri,kawin,7500000,Wiraswasta,Islam,C2,C
+0000000000000015,Maria,"Jember, 17-05-2007",Anak,belum kawin,0,Pelajar,Islam,C2,C
+0000000000000016,Brian,"Jember, 08-03-2002",Anak,belum kawin,2700000,Swasta,Islam,C2,C
+0000000000000017,Bima,"Jember, 20-03-2003",Anak,belum kawin,4000000,Swasta,Islam,C2,C
+0000000000000018,Pak Karno,"Jember, 15-09-1981",Kepala Keluarga,kawin,3400000,Wiraswasta,Islam,C3,C
+0000000000000019,Bu Karno,"Jember, 06-03-1980",Istri,kawin,0,Tidak Bekerja,Islam,C3,C
+0000000000000020,Nini,"Jember, 03-09-2016",Anak,belum kawin,0,Pelajar,Islam,C3,C
+0000000000000021,Gina,"Jember, 16-01-2005",Anak,belum kawin,0,Pelajar,Islam,C3,C
+0000000000000022,Andra,"Jember, 19-04-2005",Anak,belum kawin,0,Pelajar,Islam,C3,C
+0000000000000023,Randi,"Jember, 19-02-2004",Anak,belum kawin,0,Pelajar,Islam,C3,C
+0000000000000024,Pak Qodri,"Jember, 11-09-1980",Kepala Keluarga,kawin,6166126,BUMN,Islam,C4,C
+0000000000000025,Bu Qodri,"Jember, 05-07-1983",Istri,kawin,0,Tidak Bekerja,Islam,C4,C
+0000000000000026,Rodrigo,"Jember, 07-10-2007",Anak,belum kawin,0,Pelajar,Islam,C4,C
+0000000000000027,Anisa,"Jember, 18-04-2011",Anak,belum kawin,0,Pelajar,Islam,C4,C
+0000000000000028,Pak Joko,"Jember, 28-05-1986",Kepala Keluarga,kawin,0,Tidak Bekerja,Islam,C5,C
+0000000000000029,Bu Joko,"Jember, 06-08-1983",Istri,kawin,3766594,PNS,Islam,C5,C
+0000000000000030,Sutono,"Jember, 04-10-2003",Anak,belum kawin,2900000,Swasta,Islam,C5,C
+0000000000000031,Tina,"Jember, 10-02-2018",Anak,belum kawin,0,Tidak Bekerja,Islam,C5,C
+0000000000000032,Dono,"Jember, 28-07-2012",Anak,belum kawin,0,Pelajar,Islam,C5,C
+0000000000000033,Pak Parjo,"Jember, 09-06-1980",Kepala Keluarga,kawin,4000000,Swasta,Islam,C6,C
+0000000000000034,Bu Parjo,"Jember, 06-08-1983",Istri,kawin,0,Tidak Bekerja,Islam,C6,C
+0000000000000035,Nana,"Jember, 27-12-2016",Anak,belum kawin,0,Pelajar,Islam,C6,C
+0000000000000036,Gani,"Jember, 03-12-2013",Anak,belum kawin,0,Pelajar,Islam,C6,C
+0000000000000037,Aulia,"Jember, 18-04-2006",Anak,belum kawin,0,Pelajar,Islam,C6,C
+0000000000000038,Kardi,"Jember, 17-06-2019",Anak,belum kawin,0,Tidak Bekerja,Islam,C6,C
+0000000000000039,Pak Hari,"Jember, 08-09-1984",Kepala Keluarga,kawin,624888,PNS,Islam,C7,C
+0000000000000040,Bu Hari,"Jember, 21-02-1976",Istri,kawin,4100000,Swasta,Islam,C7,C
+0000000000000041,Ari,"Jember, 27-01-2011",Anak,belum kawin,0,Pelajar,Islam,C7,C
+0000000000000042,Ita,"Jember, 05-12-2008",Anak,belum kawin,0,Pelajar,Islam,C7,C
+0000000000000043,Barni,"Jember, 06-11-2010",Anak,belum kawin,0,Pelajar,Islam,C7,C
+0000000000000044,Pak Bakri,"Jember, 21-11-1985",Kepala Keluarga,kawin,5798308,Swasta,Islam,C8,C
+0000000000000045,Bu Bakri,"Jember, 14-09-1987",Istri,kawin,5700000,PNS,Islam,C8,C
+0000000000000046,Ardi,"Jember, 25-12-2017",Anak,belum kawin,0,Pelajar,Islam,C8,C
+0000000000000047,Arda,"Jember, 23-07-2004",Anak,belum kawin,0,Pelajar,Islam,C8,C
+0000000000000048,Indri,"Jember, 26-12-2012",Anak,belum kawin,0,Pelajar,Islam,C8,C
+0000000000000049,Pak Fahri,"Jember, 25-06-1977",Kepala Keluarga,kawin,6100000,PNS,Islam,C9,C
+0000000000000050,Bu Fahri,"Jember, 20-12-1986",Istri,kawin,2803121,Swasta,Islam,C9,C
+0000000000000051,Farhan,"Jember, 16-08-2004",Anak,belum kawin,0,Pelajar,Islam,C9,C
+0000000000000052,Fikri,"Jember, 19-10-2014",Anak,belum kawin,0,Pelajar,Islam,C9,C
+0000000000000053,Pak Mariono,"Jember, 08-01-1982",Kepala Keluarga,kawin,6700000,Wiraswasta,Islam,C10,C
+0000000000000054,Bu Mariono,"Jember, 22-04-1981",Istri,kawin,4200000,PNS,Islam,C10,C
+0000000000000055,Akbar,"Jember, 04-02-2010",Anak,belum kawin,0,Pelajar,Islam,C10,C
+0000000000000056,Almas,"Jember, 06-05-2008",Anak,belum kawin,0,Pelajar,Islam,C10,C
+0000000000000057,Roni,"Jember, 23-10-2003",Anak,belum kawin,3700000,Swasta,Islam,C10,C
+0000000000000058,Pak Mardi,"Jember, 12-07-1976",Kepala Keluarga,kawin,0,Tidak Bekerja,Islam,C11,C
+0000000000000059,Bu Mardi,"Jember, 19-06-1987",Istri,kawin,7200000,Swasta,Islam,C11,C
+0000000000000060,Robi,"Jember, 22-02-2013",Anak,belum kawin,0,Pelajar,Islam,C11,C
+0000000000000061,Hanifa,"Jember, 19-09-2005",Anak,belum kawin,0,Pelajar,Islam,C11,C
+0000000000000062,Pak Karel,"Jember, 09-05-1976",Kepala Keluarga,kawin,6300000,Swasta,Islam,C12,C
+0000000000000063,Bu Karel,"Jember, 07-06-1980",Istri,kawin,4000000,Swasta,Islam,C12,C
+0000000000000064,Razzaqi,"Jember, 18-02-2004",Anak,belum kawin,0,Pelajar,Islam,C12,C
+0000000000000065,Nesia,"Jember, 26-04-2006",Anak,belum kawin,0,Pelajar,Islam,C12,C
+0000000000000066,Septian,"Jember, 20-04-2005",Anak,belum kawin,0,Pelajar,Islam,C12,C
+0000000000000067,Pak Tiono,"Jember, 18-05-1985",Kepala Keluarga,kawin,3300000,Swasta,Islam,C13,C
+0000000000000068,Bu Tiono,"Jember, 20-10-1978",Istri,kawin,0,Tidak Bekerja,Islam,C13,C
+0000000000000069,Chintya,"Jember, 11-08-2015",Anak,belum kawin,0,Pelajar,Islam,C13,C
+0000000000000070,Fania,"Jember, 24-05-2017",Anak,belum kawin,0,Pelajar,Islam,C13,C
+0000000000000071,Aji,"Jember, 04-10-2008",Anak,belum kawin,0,Pelajar,Islam,C13,C
+0000000000000072,Pak Baim,"Jember, 02-09-1982",Kepala Keluarga,kawin,7200000,Swasta,Islam,C14,C
+0000000000000073,Bu Baim,"Jember, 03-01-1988",Istri,kawin,3800000,BUMN,Islam,C14,C
+0000000000000074,Mail,"Jember, 14-10-2012",Anak,belum kawin,0,Pelajar,Islam,C14,C
+0000000000000075,Susanti,"Jember, 24-12-2013",Anak,belum kawin,0,Pelajar,Islam,C14,C
